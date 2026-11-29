@@ -1,39 +1,25 @@
-export const VERSION = 2;
-export const questions = [
- {title:'2027，想让哪组颜色陪你过日常？',note:'选你愿意经常看到、长期使用的颜色。',options:['奶油白、浅杏、暖棕','鼠尾草绿、米白、橄榄绿','雾蓝、浅灰、藏蓝','灰粉、豆沙、酒红'],palettes:[['#F6ECDD','#E3B787','#986B4E'],['#A6B59B','#EEEFE7','#687B55'],['#A3BBD4','#E0E3E9','#354A66'],['#D2ADB7','#B98090','#773D52']]},
- {title:'哪个日常小麻烦，你最想解决？',options:['小东西总散着，找起来费劲','充电、灯光或手机摆放不顺手','出门带东西，又重又不方便','休息时，还差一点舒服劲儿']},
- {title:'逛集合店，你最容易在哪儿停下？',options:['镜梳、小包、整理小物','台灯、支架、便捷小工具','轻便的通勤和出行用品','柔软织物、放松休息用品']},
- {title:'每天用的小物件，你喜欢什么样？',options:['简洁耐看，装饰少一点','圆润柔和，颜色温柔','有复古感，材质细节特别','带点新奇巧思，看着有趣']},
- {title:'遇到没用过的新奇小东西，你会？',options:['喜欢就试，体验本身就有意思','先看能不能经常用，再决定','先看真实评价，少踩点坑','通常继续用熟悉、顺手的东西']},
- {title:'什么最容易让你对好东西失去兴趣？',options:['清洗、保养太麻烦','太占地方，不知道放哪儿','好看，却很少有机会用','用着不够舒服、不够顺手']},
- {title:'能免费升级一处生活细节，你选？',options:['整理自己和收好随身小物','常待的桌面，用起来更方便','日常出门，轻便又省心','休息的时候，更舒服一点']},
- {title:'整理自己的时候，最想改善什么？',options:['随身小物，分类更好找','梳头照镜子，舒服又好用','出门的包，装得轻巧有序','这些目前都挺满意']},
- {title:'下面哪些已经顺手，暂时不想换？',note:'可多选；都没有就选最后一项。',multi:true,options:['化妆包、随身收纳包','梳子或镜子','包中包、分装小袋','暂时没有特别满意的']},
- {title:'给2027许个小愿望，你更希望？',options:['东西好找，生活更有序','每天多一点舒服的休息','出门轻便，少手忙脚乱','常用的东西顺手，少点打断']}
+export const VERSION=3;
+export const questions=[
+ {title:'逛生活小店，哪一区最让你停下来？',options:['有质感的镜梳、梳妆小物','追剧、桌面上的便捷小工具','漂亮又轻巧的小包、整理用品','没见过的新口味、新奇小设计']},
+ {title:'忙完一天，哪份小奖励最对胃口？',options:['洗漱打理好，清清爽爽地变漂亮','找个舒服姿势，看几集轻松短剧','尝一点喜欢的口味的新搭配','窝进柔软的小角落，安静放松']},
+ {title:'每天用的小东西，你最愿意为哪点升级？',options:['外形、颜色、细节更有质感','真的省事，用起来特别顺手','触感和使用感受更舒服','有巧思，能带来一点新鲜感']},
+ {title:'东西好看又新鲜，什么会让你放弃？',options:['清洗、保养太麻烦','又重又占地方，放着也费事','口味、尺寸或适配不确定','很心动，但很少有机会用']},
+ {title:'刷视频或追剧时，哪点最想改善？',options:['老拿着手机，手有点累','想换个姿势，屏幕却不好摆','坐着躺着，都差一点舒服','目前挺顺手，不需要添设备']},
+ {title:'梳妆和出门准备，哪处最值得改善？',options:['镜子和光线，看得更清楚','梳头打理，舒服又顺手','小物分类，想拿的立刻找到','这些都很满意，不想再添']},
+ {title:'看到没尝过的限定饮品，你更可能？',options:['喜欢的老口味有新搭配，就试试','颜值、包装很漂亮，会有点心动','组合越奇特，越想尝尝看','先看真实评价，值得才试']},
+ {title:'只能留一份日常小升级，你会选？',options:['漂亮又好用的梳妆小物','让看剧、放松更舒服的小搭档','每天出门都用得上的随身小物','一份能尝到新鲜感的小享受']},
+ {title:'2027，想让哪组颜色陪你过日常？',note:'想想会长期使用的小物，选最喜欢的配色。',options:['奶油白、浅杏、暖棕','鼠尾草绿、米白、橄榄绿','雾蓝、浅灰、藏蓝','灰粉、豆沙、酒红'],palettes:[['#F6ECDD','#E3B787','#986B4E'],['#A6B59B','#EEEFE7','#687B55'],['#A3BBD4','#E0E3E9','#354A66'],['#D2ADB7','#B98090','#773D52']]},
+ {title:'身边常用的小物件，你偏爱哪种风格？',options:['简洁素色，少装饰、耐看','温柔圆润，淡淡的颜色','带点复古，材质细节特别','有趣的小巧思，但不过分夸张']}
 ];
-const routes=['order','desk','travel','comfort'];
-const followups={
- order:{title:'整理自己的时候，最想改善什么？',options:['随身小物，分类更好找','梳头照镜子，舒服又好用','出门的包，装得轻巧有序','这些目前都挺满意'],owned:['化妆包、随身收纳包','梳子或镜子','包中包、分装小袋','暂时没有特别满意的']},
- desk:{title:'桌面上，哪个细节最想变顺手？',options:['手机摆放和看屏幕','灯光和桌面照明','充电、续航和线材整理','这些目前都挺满意'],owned:['手机支架','桌面灯','充电器或移动电源','暂时没有特别满意的']},
- travel:{title:'出门的时候，最想轻松一点的是？',options:['遮阳挡雨，轻便又好带','东西分装，拿取更方便','手机有电，出门更安心','这些目前都挺满意'],owned:['轻便雨伞','随身收纳或分装小包','移动电源','暂时没有特别满意的']},
- comfort:{title:'给休息加一点舒适，你更在意？',options:['遮光好，眼睛能安静休息','盖着或摸着，柔软又舒服','久坐的时候，身体有支撑','这些目前都挺满意'],owned:['眼罩','柔软的盖毯','靠垫或坐垫','暂时没有特别满意的']}
+export const METHOD={
+ title:'消费偏好分析，不是人格诊断',
+ summary:'借鉴消费研究对享乐价值与实用价值的区分，同时考虑使用便利性。通过具体场景、重复出现的线索与排除条件，生成日常物件灵感。',
+ limit:'这10道自编情境题未经心理测量效度验证；维度只描述本次选择，匹配规则不代表喜欢概率。幸运色用于趣味呈现，不预测运势。',
+ sources:[{title:'Batra & Ahtola（1991）：享乐价值与实用价值',url:'https://doi.org/10.1007/BF00436035'},{title:'Baskin 等（2014）：物品的吸引力与实际使用便利性',url:'https://doi.org/10.1086/675737'}]
 };
-export function getRoute(a=[]){
- if(Number.isInteger(a[6])&&a[6]>=0&&a[6]<4)return routes[a[6]];
- const scores={order:0,desk:0,travel:0,comfort:0};
- for(const [i,w]of [[1,3],[2,2],[6,4]])if(Number.isInteger(a[i])&&a[i]>=0&&a[i]<4)scores[routes[a[i]]]+=w;
- const priority=routes[a[6]]??'order';
- return routes.slice().sort((x,y)=>scores[y]-scores[x]||(x===priority?-1:y===priority?1:0))[0];
-}
-export function getQuestions(a=[]){
- const f=followups[getRoute(a)];
- return questions.map((q,i)=>i===7?{...q,title:f.title,options:f.options}:i===8?{...q,options:f.owned}:q);
-}
-export function validatePartial(a){
- return Array.isArray(a)&&a.length===10&&a.every((v,i)=>v===null||(i===8
- ?Array.isArray(v)&&v.length>0&&new Set(v).size===v.length&&v.every(x=>Number.isInteger(x)&&x>=0&&x<4)&&!(v.includes(3)&&v.length>1)
- :Number.isInteger(v)&&v>=0&&v<4));
-}
+export const getQuestions=()=>questions;
+export const getRoute=()=> 'v3';
+export function validatePartial(a){return Array.isArray(a)&&a.length===10&&Array.from(a).every(v=>v===null||Number.isInteger(v)&&v>=0&&v<4);}
 export function validateAnswers(a){return validatePartial(a)&&a.every(v=>v!==null);}
 export const colors = [
   {id:'apricot',name:'暖杏',english:'APRICOT GLOW',hex:'#DBAA75',ink:'#67452C',light:'#FBF0E2',palette:['#DBAA75','#F7EADA','#98755B'],poem:'把平常的日子，过得有滋有味。',description:'暖杏是晨光和温热面包之间的颜色。你在日常配色里选了奶油白、浅杏与暖棕：温暖、有质感，也适合长久相处。',ritual:'留一点时间给认真吃饭、慢慢出门，和那些微小但确定的快乐。'},
@@ -42,41 +28,71 @@ export const colors = [
   {id:'rose',name:'豆沙玫瑰',english:'DUSTY ROSE',hex:'#C998AA',ink:'#784458',light:'#F9EBF1',palette:['#C998AA','#EEDDE2','#8F566B'],poem:'温柔有自己的颜色，也有自己的光。',description:'豆沙玫瑰是花瓣和傍晚之间的颜色。你在日常配色里选了灰粉、豆沙与酒红：柔和而不寡淡，一点细节就能带来好心情。',ritual:'让一个常用的小物件换上喜欢的颜色，把一点美感放进每天都会遇到的地方。'}
 ];
 
-const routines = {
-  order:{id:'order',title:'把日常整理得刚刚好',keyword:'有序 · 轻巧 · 顺手',summary:'你的选择多次落在整理、收纳和方便取用上。对你来说，东西好找、日常省心，是很实在的幸福感。',tip:'给经常找不到的小东西留一个固定位置，少一次翻找，就多一点轻松。'},
-  desk:{id:'desk',title:'让常用的东西更顺手',keyword:'便捷 · 清爽 · 省心',summary:'你的选择多次指向桌面、手机使用和日常便利。你在意的是，小细节能否真正解决麻烦，让每一天少一点打断。',tip:'先解决一个反复出现的小麻烦。一次舒服的照明，或顺手的摆放，也能改变每天的体验。'},
-  travel:{id:'travel',title:'轻装出门，随心走走',keyword:'轻便 · 自在 · 流动',summary:'你的选择更多落在出门、携带和行动方便上。能轻一点、少一点负担，往往比多添一件东西更让你心动。',tip:'出门前减掉一件不常用的东西，给偶然遇见的新鲜事留一点空间。'},
-  comfort:{id:'comfort',title:'给自己留一块舒服的地方',keyword:'松弛 · 柔软 · 充电',summary:'你的选择多次指向休息、舒适和放松。忙碌之后，一个真正舒服的片刻，是你希望留给自己的小小奖励。',tip:'在一天里留一段不用完成任何任务的时间，认真感受喜欢的触感、光线和安静。'}
-};
 
-const alphabet='0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-function base32(n,width){let s='';do{s=alphabet[Number(n&31n)]+s;n>>=5n;}while(n>0n);return s.padStart(width,'0');}
-function from32(s){let n=0n;for(const c of s){const v=alphabet.indexOf(c);if(v<0)throw new Error('编号格式不正确');n=(n<<5n)|BigInt(v);}return n;}
-function checksum(s){let crc=0xFFFF;for(let i=0;i<s.length;i++){crc^=s.charCodeAt(i)<<8;for(let j=0;j<8;j++)crc=(crc&0x8000)?((crc<<1)^0x1021)&0xFFFF:(crc<<1)&0xFFFF;}return crc.toString(16).toUpperCase().padStart(4,'0');}
-export function encodeResult(a){
- if(!validateAnswers(a))throw new Error('请先完成全部题目');
- let n=0n;for(let i=0;i<10;i++){const v=i===8?a[i].reduce((s,x)=>s|(1<<x),0):a[i];n=(n<<BigInt(i===8?4:2))|BigInt(v);}
- const bytes=globalThis.crypto.getRandomValues(new Uint8Array(6));let random=0n;for(const b of bytes)random=(random<<8n)|BigInt(b);
- const body=`LC27-2-${base32(n,5)}-${base32(random,10)}`;return `${body}-${checksum(body)}`;
-}
-export function decodeResult(input){
- const code=String(input).trim().toUpperCase();
- if(!/^LC27-2-[0-9A-HJKMNP-TV-Z]{5}-[0-9A-HJKMNP-TV-Z]{10}-[0-9A-F]{4}$/.test(code))throw new Error('结果编号格式不正确或版本不支持');
- const body=code.slice(0,-5);if(checksum(body)!==code.slice(-4))throw new Error('结果编号校验未通过，请核对完整编号');
- let n=from32(code.split('-')[2]);const answers=Array(10);
- for(let i=9;i>=0;i--){const bits=i===8?4:2,v=Number(n&((1n<<BigInt(bits))-1n));n>>=BigInt(bits);answers[i]=i===8?[0,1,2,3].filter(j=>v&(1<<j)):v;}
- if(n!==0n||!validateAnswers(answers))throw new Error('结果编号中的选项无效');return {version:2,code,answers};
+const signals=[
+ [[3,1,0,0],[0,2,1,0],[2,2,0,0],[1,0,3,0]],
+ [[2,0,0,1],[0,1,0,2],[0,0,2,1],[0,0,0,3]],
+ [[3,0,0,0],[0,3,0,0],[0,0,0,3],[0,0,3,0]],
+ [[0,3,0,1],[0,3,0,0],[0,2,0,0],[0,3,0,0]],
+ [[0,3,0,1],[0,2,0,2],[0,0,0,3],[0,0,0,0]],
+ [[3,2,0,0],[0,2,0,2],[1,3,0,0],[0,1,0,0]],
+ [[0,2,1,0],[3,0,1,0],[0,0,3,0],[0,3,0,0]],
+ [[2,2,0,0],[0,2,0,2],[0,3,0,0],[0,0,3,1]],
+ [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],
+ [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]
+];
+const dimensionInfo=[['aesthetic','悦己审美','外观、细节与精致感'],['utility','实用省心','顺手、轻便与日常频率'],['novelty','尝新探索','新口味、新设计与好奇心'],['comfort','舒适松弛','触感、放松与使用感受']];
+const catalogue=[
+ {id:'mirror',name:'便携补光小镜',group:'beauty',icon:'mirror',qualities:[3,2,1,1],scene:'出门前随手整理，也能照顾到细节',reason:'把喜欢的精致感放进每天都会遇到的梳妆场景，小巧款更容易融入日常。'},
+ {id:'comb',name:'轻巧气垫梳',group:'beauty',icon:'comb',qualities:[2,3,0,3],scene:'给每天的梳头打理做一点升级',reason:'日常打理的顺手感和舒适感都有价值，优先看轻巧、好握、易清洁的款式。'},
+ {id:'makeup',name:'分隔化妆小包',group:'beauty',icon:'pouch',qualities:[3,3,0,1],scene:'梳妆小物各有位置，出门更轻松',reason:'用清晰分区承接对精致与顺手的双重偏好，颜色和材质可以按你的风格来选。'},
+ {id:'stand',name:'折叠看剧支架',group:'digital',icon:'stand',qualities:[1,3,1,3],scene:'让屏幕有个位置，双手可以休息',reason:'把轻松看剧变得更方便，选择折叠后不占地方、角度好调的简单款式。'},
+ {id:'pouch',name:'轻薄随身整理包',group:'carry',icon:'pouch',qualities:[2,3,0,1],scene:'把常带的小东西轻巧地收在一起',reason:'让好看落在随身实用的小细节里，分区别太复杂，拿取和清洁都更省心。'},
+ {id:'tray',name:'趣味桌面归位盒',group:'carry',icon:'box',qualities:[3,2,2,1],scene:'常用的小物，有一个看着开心的位置',reason:'给新鲜感一个实际用途；用一个小巧的归位点，承接你喜欢的颜色和设计细节。'},
+ {id:'mask',name:'轻柔遮光眼罩',group:'comfort',icon:'mask',qualities:[1,2,0,3],scene:'给自己的安静休息留一点仪式感',reason:'把舒适感做成轻便的小物，重点看不勒、好清洗；是否习惯戴眼罩仍可以慢慢确认。'},
+ {id:'throw',name:'柔软午休小毯',group:'comfort',icon:'throw',qualities:[2,1,0,3],scene:'窝着看剧或午休时，多一点柔软',reason:'把喜欢的颜色和舒服的触感放在一起，更适合家里或办公室固定使用的小尺寸款。'},
+ {id:'cushion',name:'轻巧支撑靠垫',group:'comfort',icon:'cushion',qualities:[1,2,0,3],scene:'给常坐的小角落添一点舒服的支撑',reason:'从经常使用的坐姿场景出发，先确认大小和软硬喜好，再挑易拆洗、不过分厚重的款式。'},
+ {id:'drink',name:'限定口味饮品体验',group:'experience',icon:'drink',qualities:[2,1,3,2],scene:'给熟悉的生活，尝一口小小的新鲜',reason:'把好奇心用在一次轻量体验上，可以先从喜欢的口味的新搭配开始，不必押注整套陌生味道。'}
+];
+function categoryCues(a){
+ const c={beauty:[],digital:[],carry:[],comfort:[],experience:[]};
+ const add=(group,q,w)=>c[group].push({q:q+1,w});
+ add(['beauty','digital','carry','experience'][a[0]],0,3);
+ add(['beauty','digital','experience','comfort'][a[1]],1,2);
+ if(a[4]<2)add('digital',4,5);else if(a[4]===2)add('comfort',4,4);
+ if(a[5]<3)add('beauty',5,4);
+ if(a[6]===0)add('experience',6,1);else if(a[6]===2)add('experience',6,3);
+ if(a[7]===0)add('beauty',7,6);else if(a[7]===1){add('digital',7,3);add('comfort',7,3);}else add(a[7]===2?'carry':'experience',7,6);
+ return c;
 }
 export function analyze(a){
  if(!validateAnswers(a))throw new Error('请先完成全部题目');
- const scores={order:0,desk:0,travel:0,comfort:0};
- for(const [i,w,keys]of [[1,3,routes],[2,2,routes],[6,4,routes],[9,2,['order','comfort','travel','desk']]])scores[keys[a[i]]]+=w;
- const priority=routes[a[6]],ranked=routes.slice().sort((x,y)=>scores[y]-scores[x]||(x===priority?-1:y===priority?1:0));
- const routine=routines[ranked[0]],close=scores[ranked[0]]-scores[ranked[1]]<=2;
- const style=['简洁耐看','柔和圆润','复古细节','趣味巧思'][a[3]];
- const novelty=['你愿意为新鲜体验留一点位置。','你愿意尝鲜，也希望它能融入日常。','你更愿意先看实际体验，再决定要不要尝试。','你更珍惜已经熟悉、用着顺手的东西。'][a[4]];
- const limits=['少一点清洗与保养负担，会轻松很多','给生活留一点空间很重要','喜欢的东西也要真正用得起来','舒服与顺手，和好看同样重要'][a[5]];
- const qs=getQuestions(a),owned=a[8].filter(x=>x!==3).map(x=>qs[8].options[x]);
- return {color:colors[a[0]],routine,scores,close,secondary:routines[ranked[1]],style,novelty,limits,owned,route:getRoute(a),detail:qs[7].options[a[7]],detailSatisfied:a[7]===3,
- insight:close?`你同时在意「${routine.title}」与「${routines[ranked[1]].title}」。这次的选择没有明显只偏向一边，可以给两种需要都留一点空间。`:routine.summary};
+ const raw=[0,0,0,0],max=[0,0,0,0],evidence=[[],[],[],[]];
+ for(let q=0;q<10;q++)for(let j=0;j<4;j++){raw[j]+=signals[q][a[q]][j];max[j]+=Math.max(...signals[q].map(v=>v[j]));if(signals[q][a[q]][j]>=2)evidence[j].push(q+1);}
+ const dimensions=dimensionInfo.map(([id,name,meaning],j)=>({id,name,meaning,value:Math.round(raw[j]/max[j]*100),evidence:evidence[j],label:raw[j]/max[j]>=.53&&evidence[j].length>=2?'较明显':raw[j]/max[j]>=.25?'有一些':'暂不明显'}));
+ const d=Object.fromEntries(dimensions.map(x=>[x.id,x.value]));
+ let profile,interpretation;
+ if(d.aesthetic>=45&&d.utility>=45){profile='精致实用派';interpretation='你更愿意让好看进入每天会用的东西里：颜色、材质和细节带来愉悦，顺手与使用频率决定它能否长久留下。适合你的，是日常用品的一点质感升级。';}
+ else if(d.novelty>=45&&d.novelty>=d.utility){profile='轻量尝鲜派';interpretation='新鲜感会让你愿意停下来多看一眼。你的日常灵感可以从新口味、小设计和有巧思的物件开始；先用小体量体验探索，再决定哪些值得长期留下。';}
+ else if(d.comfort>=40&&d.comfort>d.aesthetic){profile='松弛悦己派';interpretation='你更在意一个东西实际用起来的感受。能让身体放松、让追剧或休息少一点负担的小升级，更容易成为生活里经常想起的存在。';}
+ else if(d.utility>=d.aesthetic){profile='省心升级派';interpretation='你对物件的判断更贴近日常：拿取是否方便、能否减少麻烦、是否经常用得到。清晰、轻巧、好上手的小物，更容易给你持续的满足感。';}
+ else{profile='细节心动派';interpretation='你会被外观、触感和设计细节打动，也愿意让生活保留一点轻盈的乐趣。适合先从常看见、常接触的小物入手，让心动有一个具体的落点。';}
+ const tradeoff=[
+ '你愿意让日常更有质感，也明确不想增加清洗和保养的任务。适合优先选择结构简单、容易清洁的小物，把精致感留在使用里。',
+ '你会考虑物件进入生活之后的空间和携带负担。小巧、轻便、能收起来的设计，更有机会让新鲜感变成长期的陪伴。',
+ '你对口味、尺寸和适配的不确定性比较在意。适合先从可调节、好适配，或熟悉基础上的小变化开始，让尝试更轻松。',
+ '你的心动会经过“能不能经常用”的筛选。更适合升级已有的日常场景，让新物件有明确用途，减少买来后闲置的机会。'
+ ][a[3]]+(a[6]===0?' 你对饮品的选择也偏向熟悉口味上的小变化，尝鲜可以循序渐进。':a[6]===2?' 在饮品场景里你又愿意探索奇特组合，好奇心可以先放在低负担的小体验上。':'');
+ const cues=categoryCues(a);
+ let objects=catalogue.filter(o=>!(a[5]===3&&o.group==='beauty')&&!(a[4]===3&&o.id==='stand')).map(o=>{
+  let bonus=0;if(o.id===['mirror','comb','makeup'][a[5]])bonus+=5;if(o.id==='cushion'&&a[4]===2)bonus+=4;
+  if(a[3]===1&&['throw','cushion'].includes(o.id))bonus-=5;if(a[6]===3&&o.id==='drink')bonus-=3;
+  const ev=cues[o.group].map(x=>x.q),aff=cues[o.group].reduce((s,x)=>s+x.w,0);
+  const fit=o.qualities.reduce((sum,v,j)=>sum+v*dimensions[j].value/100,0);
+  return {...o,score:aff*3+fit+bonus,evidence:ev.length?[...new Set(ev)]:[3],support:ev.length>=2?'多条线索支持':ev.length===1?'单一场景线索':'探索灵感'};
+ }).sort((x,y)=>y.score-x.score||x.id.localeCompare(y.id));
+ const selected=[],counts={},families=new Set();for(const o of objects){const family=['makeup','pouch'].includes(o.id)?'bag':o.id;if((counts[o.group]??0)>=2||families.has(family))continue;selected.push(o);families.add(family);counts[o.group]=(counts[o.group]??0)+1;if(selected.length===4)break;}
+ const confidence=selected[0].support==='多条线索支持'?'主要方向有多条线索支持':'这次偏好适合继续探索';
+ const note=a[5]===3?'你已表示梳妆用品很满意，这次的小物灵感避开了镜梳与化妆包。':a[4]===3?'你表示看剧设备已经顺手，这次不再推荐看剧支架。':'物件只是偏好灵感，是否已有、具体规格与实际使用习惯仍需确认。';
+ return {color:colors[a[8]],profile,interpretation,tradeoff,dimensions,objects:selected,confidence,note,style:['简洁素色','温柔圆润','复古细节','有趣巧思'][a[9]],method:METHOD};
 }
